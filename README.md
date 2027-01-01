@@ -6,7 +6,7 @@ EU UIC / EIK: `209090912` · EC PIC: `865986222` · ORCID: [`0009-0004-8070-1348
 [![Official Profile](https://img.shields.io/badge/Official%20Profile-aeterna.website-0B1F3A?style=flat-square)](https://aeterna.website/dimitar-prodromov)
 [![PQC NIS2/DORA](https://img.shields.io/badge/NIS2%20%2F%20DORA-PQC%20Sidecar%20v3.0-1D4ED8?style=flat-square)](https://aeterna.website/pqc)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--8070--1348-A6CE39?style=flat-square)](https://orcid.org/0009-0004-8070-1348)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dimitar%20Prodromov-0A66C2?style=flat-square)](https://www.linkedin.com/in/dimitar-prodromov-1818b3399/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dimitar%20Prodromov-0A66C2?style=flat-square)](https://www.linkedin.com/in/qantum/)
 
 ---
 
